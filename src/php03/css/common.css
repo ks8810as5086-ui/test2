@@ -1,0 +1,39 @@
+.header {
+    /* headerタグはブロックレベルだから、横幅指定なくても、画面いっぱいに広がる。固定ヘッダーやアブソリュートを使う時はwidth:100%が必要。今回は色のみ。背景を担当する */
+    background: #000;
+}
+.header__innner {
+    /* innnerはコンテンツの幅を指定 */
+    max-width: 1230px;
+    margin: 0 auto;
+    padding: 20px 15px;
+}
+.header__logo{
+    /* ロゴ自体の設定 */
+    /* aタグだからデフォで青色、下線付き、消すこと大事 */
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+}
+.quiz__content {
+    background: #000;
+    margin: 50px auto;
+    padding: 20px 15px;
+    max-width: 600px;
+
+}
+.question {
+    margin: 0 auto;
+    padding: 10px 20px;
+    width: 550px;
+    border-radius: 3px;
+    background: #000;
+    text-align: center;
+}
+.question__text {
+    color: #fff;
+    text-align: left;
+    font-size: 18px;
+
+}
